@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gradleup",
+    "module": "gr8-plugin-common",
+    "version": "0.11.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gr8-plugin-common-0.11.3.jar",
+          "url": "gr8-plugin-common-0.11.3.jar",
+          "size": 36373,
+          "sha512": "5bf5a0de0df077d0e672b85be0e86e9b5b789780256f29ee082c9c2f8dc0fc2fb7502728be5e9863f02ffb44d7a5f75a7a92e17bcff4016e139c372b57e52a1d",
+          "sha256": "8103a1c0941e4d94d986e328b24ba00068b2aa0329e4b84cf0b836f5dc87c5ba",
+          "sha1": "3bf14a47cdfdde4086b1cf9472fd281b75b05404",
+          "md5": "9ac7965cb2b2d339d65124010e9a15e4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gr8-plugin-common-0.11.3.jar",
+          "url": "gr8-plugin-common-0.11.3.jar",
+          "size": 36373,
+          "sha512": "5bf5a0de0df077d0e672b85be0e86e9b5b789780256f29ee082c9c2f8dc0fc2fb7502728be5e9863f02ffb44d7a5f75a7a92e17bcff4016e139c372b57e52a1d",
+          "sha256": "8103a1c0941e4d94d986e328b24ba00068b2aa0329e4b84cf0b836f5dc87c5ba",
+          "sha1": "3bf14a47cdfdde4086b1cf9472fd281b75b05404",
+          "md5": "9ac7965cb2b2d339d65124010e9a15e4"
+        }
+      ]
+    }
+  ]
+}

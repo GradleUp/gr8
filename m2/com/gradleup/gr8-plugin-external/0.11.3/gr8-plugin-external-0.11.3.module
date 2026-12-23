@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gradleup",
+    "module": "gr8-plugin-external",
+    "version": "0.11.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gr8-plugin-external-0.11.3.jar",
+          "url": "gr8-plugin-external-0.11.3.jar",
+          "size": 2052,
+          "sha512": "eadfec1d6a086d573f94d2703c20f47aefe0ac24ca24fb56de1b8083e1900b91f1ca7c9c627db0c404a95d4acf9fa6a495984c28d543761e520cbf603b201f8e",
+          "sha256": "953f357fc5c81fde925b83ec86ace96e2eca3e03e27eb62f1c255277536b61b6",
+          "sha1": "8c0e649c2d09c95d7d3e7f21b56790492e3af861",
+          "md5": "1ac3c874205c743df024c38e95ac14b7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.gradleup",
+          "module": "gr8-plugin-common",
+          "version": {
+            "requires": "0.11.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gr8-plugin-external-0.11.3.jar",
+          "url": "gr8-plugin-external-0.11.3.jar",
+          "size": 2052,
+          "sha512": "eadfec1d6a086d573f94d2703c20f47aefe0ac24ca24fb56de1b8083e1900b91f1ca7c9c627db0c404a95d4acf9fa6a495984c28d543761e520cbf603b201f8e",
+          "sha256": "953f357fc5c81fde925b83ec86ace96e2eca3e03e27eb62f1c255277536b61b6",
+          "sha1": "8c0e649c2d09c95d7d3e7f21b56790492e3af861",
+          "md5": "1ac3c874205c743df024c38e95ac14b7"
+        }
+      ]
+    }
+  ]
+}
