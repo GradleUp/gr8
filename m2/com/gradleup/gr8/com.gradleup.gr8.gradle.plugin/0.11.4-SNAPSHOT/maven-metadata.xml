@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>com.gradleup.gr8</groupId>
+  <artifactId>com.gradleup.gr8.gradle.plugin</artifactId>
+  <versioning>
+    <lastUpdated>20261223093036</lastUpdated>
+    <snapshot>
+      <timestamp>20261223.093036</timestamp>
+      <buildNumber>1</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>0.11.4-20261223.093036-1</value>
+        <updated>20261223093036</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>0.11.4-SNAPSHOT</version>
+</metadata>

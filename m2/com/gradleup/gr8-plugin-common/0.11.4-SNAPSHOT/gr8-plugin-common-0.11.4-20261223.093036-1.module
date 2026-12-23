@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gradleup",
+    "module": "gr8-plugin-common",
+    "version": "0.11.4-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gr8-plugin-common-0.11.4-SNAPSHOT.jar",
+          "url": "gr8-plugin-common-0.11.4-SNAPSHOT.jar",
+          "size": 36373,
+          "sha512": "d91c27536da78e428822531bad099e7fcf35bf21b1230d19587e39c303f4c6c957248ff473dcce57578ca4f3b550c9a0c6331b728e5345ec6a107ee6a9eefd79",
+          "sha256": "cc8b4c771c0ffbebf7227187a1fc6f677d83c128ea845d5a8054a6c0764c63f0",
+          "sha1": "03bfa98f611a824c2e1a1f97a8b5845461d0ded7",
+          "md5": "8c04b997d373f4e3b3e013122f68fbab"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gr8-plugin-common-0.11.4-SNAPSHOT.jar",
+          "url": "gr8-plugin-common-0.11.4-SNAPSHOT.jar",
+          "size": 36373,
+          "sha512": "d91c27536da78e428822531bad099e7fcf35bf21b1230d19587e39c303f4c6c957248ff473dcce57578ca4f3b550c9a0c6331b728e5345ec6a107ee6a9eefd79",
+          "sha256": "cc8b4c771c0ffbebf7227187a1fc6f677d83c128ea845d5a8054a6c0764c63f0",
+          "sha1": "03bfa98f611a824c2e1a1f97a8b5845461d0ded7",
+          "md5": "8c04b997d373f4e3b3e013122f68fbab"
+        }
+      ]
+    }
+  ]
+}
