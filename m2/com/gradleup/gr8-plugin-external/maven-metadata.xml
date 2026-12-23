@@ -3,11 +3,10 @@
   <groupId>com.gradleup</groupId>
   <artifactId>gr8-plugin-external</artifactId>
   <versioning>
-    <latest>0.11.3</latest>
-    <release>0.11.3</release>
+    <latest>0.11.4-SNAPSHOT</latest>
     <versions>
-      <version>0.11.3</version>
+      <version>0.11.4-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261223091909</lastUpdated>
+    <lastUpdated>20261223092443</lastUpdated>
   </versioning>
 </metadata>
