@@ -39,10 +39,10 @@
           "name": "gr8-plugin-common-0.11.3.jar",
           "url": "gr8-plugin-common-0.11.3.jar",
           "size": 36373,
-          "sha512": "aac29c3e0a91beb0dcaa016c3e71672fb3a812a7bfbe85145b4e89b585b230f8b01b0c5babe9164366d5e094d795ed276fc8541bca182a082f7d634e8475cf22",
-          "sha256": "960242e9a3420af2bf233cc7a961e494d93d8a8e26946a97fb6c4a930442e7d2",
-          "sha1": "ccf564e4d2d38aee1e5266e5d39dd93b0c517514",
-          "md5": "4f3cf6cae15b5eb9c2030bb3a828c314"
+          "sha512": "1489cf6c212af9f4c319fe0bcda3404d85eba799c3dcbbaa1d3fc185564eb56941555c3f08856828faebcd3877bd531d78fdec70c2586d02d6ac9151fda998dc",
+          "sha256": "8f831a322e8147cb02bcd40829955992dfa3828635a84af917854ff7de16012e",
+          "sha1": "d0f4e99d593409c0e874d62bd134d28e1a16192a",
+          "md5": "3c9474596fed92b3a5c47ec8a758724d"
         }
       ]
     },
@@ -71,10 +71,10 @@
           "name": "gr8-plugin-common-0.11.3.jar",
           "url": "gr8-plugin-common-0.11.3.jar",
           "size": 36373,
-          "sha512": "aac29c3e0a91beb0dcaa016c3e71672fb3a812a7bfbe85145b4e89b585b230f8b01b0c5babe9164366d5e094d795ed276fc8541bca182a082f7d634e8475cf22",
-          "sha256": "960242e9a3420af2bf233cc7a961e494d93d8a8e26946a97fb6c4a930442e7d2",
-          "sha1": "ccf564e4d2d38aee1e5266e5d39dd93b0c517514",
-          "md5": "4f3cf6cae15b5eb9c2030bb3a828c314"
+          "sha512": "1489cf6c212af9f4c319fe0bcda3404d85eba799c3dcbbaa1d3fc185564eb56941555c3f08856828faebcd3877bd531d78fdec70c2586d02d6ac9151fda998dc",
+          "sha256": "8f831a322e8147cb02bcd40829955992dfa3828635a84af917854ff7de16012e",
+          "sha1": "d0f4e99d593409c0e874d62bd134d28e1a16192a",
+          "md5": "3c9474596fed92b3a5c47ec8a758724d"
         }
       ]
     }
